@@ -1,0 +1,538 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mai Khuê's Creative Portfolio</title>
+  <link rel="icon" type="image/x-icon" href="stickers/creature.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header class="top-nav" aria-label="Main navigation">
+    <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="nav-left">
+      <a href="#home" class="nav-link active" data-target="home">Home</a>
+      <a href="#works" class="nav-link" data-target="works">Works</a>
+      <a href="#about" class="nav-link" data-target="about">About Me</a>
+    </nav>
+
+    <div class="nav-right">
+      <a href="#connect-footer" class="pill contact-pill" data-target="about" data-scroll-target="connect-footer">Get in touch!</a>
+    </div>
+
+    <div class="mobile-nav-backdrop" id="mobile-nav-backdrop" hidden></div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <button class="mobile-nav-close" id="mobile-nav-close" type="button" aria-label="Close navigation menu">×</button>
+      <a href="#home" class="nav-link active" data-target="home">Home</a>
+      <a href="#works" class="nav-link" data-target="works">Works</a>
+      <a href="#about" class="nav-link" data-target="about">About Me</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HOME SECTION -->
+    <section id="home" class="page-section active" aria-label="Home">
+      <div class="home-canvas">
+        <div class="home-cluster home-cluster-top" aria-hidden="true">
+          <img src="stickers/hangcat.webp" alt="Hang" class="sticker hang">
+          <img src="stickers/what-dog.webp" alt="Dog" class="sticker what-dog">
+          <img src="stickers/stargreen.svg" alt="Star" class="sticker stargreen">
+          <img src="stickers/sleepy-sticker.svg" alt="Sleepy" class="sticker sleepy">
+          <img src="stickers/pecker.svg" alt="Pecker" class="sticker pecker">
+          <img src="stickers/orange.svg" alt="Orange" class="sticker orange">
+          <a href="#about" class="nav-link home-sticker-link" data-target="about" aria-label="About me">
+            <img src="stickers/ab-me.webp" alt="About" class="sticker ab-me">
+          </a>
+          <img src="stickers/hibiscus.svg" alt="Hibiscus" class="sticker hibiscus">
+        </div>
+
+        <div class="home-hero">
+          <div class="name-title">
+            <h1 class="name-mai" data-text="Mai">Mai</h1>
+            <h1 class="name-khue" data-text="Khuê's">Khuê's</h1>
+          </div>
+          <div class="subtitle-pill">©reative portfolio</div>
+          <div class="home-ellipse" aria-hidden="true"></div>
+        </div>
+
+        <div class="home-cluster home-cluster-bottom" aria-hidden="true">
+          <img src="stickers/creature.svg" alt="Creature" class="sticker creature">
+          <img src="stickers/berries.svg" alt="Berries" class="sticker berries">
+          <img src="stickers/question.webp" alt="Question" class="sticker question">
+          <img src="stickers/worm.webp" alt="Worm" class="sticker worm">
+
+          <a href="#works" class="nav-link home-sticker-link" data-target="works" aria-label="See my works">
+            <img src="stickers/see-my-work-sticker.webp" alt="Works" class="sticker my-works">
+          </a>
+
+          <img src="stickers/stars.svg" alt="Stars" class="sticker stars">
+          <img src="stickers/flower-e.svg" alt="Flower" class="sticker flower-e">
+          <img src="stickers/walk-man.svg" alt="Walkman" class="sticker walkman">
+        </div>
+      </div>
+    </section>
+
+    <!-- WORKS SECTION -->
+<section id="works" class="page-section" aria-label="Works" hidden>
+  <div class="works-wrap">
+    <div class="works-top-row">
+      <div class="works-top-cluster works-top-cluster-left" aria-hidden="true">
+        <img src="stickers/spark.svg" alt="Spark" class="sticker2 spark">
+        <img src="stickers/heartdot.svg" alt="Heart" class="sticker2 heartdot">
+        <img src="stickers/toothbrush.svg" alt="Toothbrush" class="sticker2 toothbrush">
+      </div>
+
+      <div class="works-title-block">
+        <h2 class="works-title" data-text="Works">Works</h2>
+        <div class="filters" role="list">
+          <div class="filter-chip">This collection is my pride and joy, and the fruit from many late nights!</div>
+        </div>
+      </div>
+
+      <div class="works-top-cluster works-top-cluster-right" aria-hidden="true">
+        <img src="stickers/dog2.svg" alt="Dog" class="sticker2 dog2">
+        <img src="stickers/strawberry.svg" alt="Strawberry" class="sticker2 strawberry">
+        <img src="stickers/create.webp" alt="Create" class="sticker2 create">
+      </div>
+    </div>
+
+        <div class="works-stage">
+          <div class="works-deck" id="works-deck">
+
+  <!-- Project 3 — GALLERY -->
+  <article class="work-card card-3"
+           data-gallery="true"
+           data-title="Illustration Collection: Digital Painting"
+           data-tag="2D & Illustration"
+           data-year="2024-ongoing"
+           data-link="your-url-here"
+           data-description="Digital art is the most familiar medium for me, and I've been exploring various styles and techniques to figure out what works best for me. This collection is a mix of personal projects and fan art that I hold very dear!"
+           data-gallery-images='[
+             {"src":"illustration/digital/aether-lumine.webp","size":"tall"},
+             {"src":"illustration/digital/dance.webp","size":"wide"},
+             {"src":"illustration/digital/yoichi.webp","size":"small"},
+             {"src":"illustration/digital/fight.webp","size":"tall"},
+             {"src":"illustration/digital/spiderava.webp","size":"small"},
+             {"src":"illustration/digital/spidergirl.webp","size":"wide"},
+             {"src":"illustration/digital/vacation.webp","size":"wide"},
+             {"src":"illustration/digital/xichlo.webp","size":"tall"},
+             {"src":"illustration/digital/madratomura.webp","size":"small"}
+           ]'
+           data-main-img="illustration/digital/dance.webp">
+    <header class="work-card-header">
+      <h3>Illustration Collection: Digital Painting</h3>
+      <div class="work-header-meta">
+        <span class="work-tag">2D & Illustration</span>
+        <span class="work-year">2024-ongoing</span>
+      </div>
+    </header>
+    <div class="work-image" aria-hidden="true"></div>
+  </article>
+
+<!-- Project 4 — GALLERY -->
+  <article class="work-card card-4"
+           data-gallery="true"
+           data-title="Illustration Collection: Anatomy Study"
+           data-tag="2D & Illustration"
+           data-year="2024"
+           data-link="your-url-here"
+           data-description="The human anatomy is a tricky thing, yet very mesmerizing to learn, observe, and draw. Each piece in this collection is a result of my exploration and practice in understanding the human form, its proportions, and its dynamic poses in various live-model drawing workshops."
+           data-gallery-images='[
+             {"src":"illustration/anatomy/bust.webp","size":"wide"},
+             {"src":"illustration/anatomy/fullbody.webp","size":"tall"},
+             {"src":"illustration/anatomy/legs.webp","size":"wide"},
+             {"src":"illustration/anatomy/faces.webp","size":"wide"},
+             {"src":"illustration/anatomy/back.webp","size":"tall"}
+           ]'
+           data-main-img="illustration/anatomy/back.webp">
+    <header class="work-card-header">
+      <h3>Illustration Collection: Anatomy Study</h3>
+      <div class="work-header-meta">
+        <span class="work-tag">2D & Illustration</span>
+        <span class="work-year">2024</span>
+      </div>
+    </header>
+    <div class="work-image" aria-hidden="true"></div>
+  </article>
+
+  <!-- Project 5 -->
+  <article class="work-card card-5" 
+           data-title="The Black Plague" 
+           data-tag="2D & Illustration" 
+           data-year="2025"
+           data-link="https://drive.google.com/file/d/1WlB8m5eepPSYV-XxtDq1vDImd_6GBYa4/view?usp=sharing"
+           data-description="The Black Plague is a collection of 12 icons portraying the most iconic aspects of the historical pandemic, drawing inspiration from old medieval artworks of the time."
+           data-overview-img="photo/theblackplague.webp" 
+         data-main-img="photo/theblackplague.webp">
+    <header class="work-card-header">
+      <h3>The Black Plague</h3>
+      <div class="work-header-meta">
+        <span class="work-tag">2D & Illustration</span>
+        <span class="work-year">2025</span>
+      </div>
+    </header>
+    <div class="work-image" aria-hidden="true"></div>
+  </article>
+
+  <!-- Project 6 -->
+  <article class="work-card card-6" 
+           data-title="Can Nghe - Vietnamese Pearl Inlay Art Expo" 
+           data-tag="3D" 
+           data-year="2025"
+           data-video="https://www.youtube.com/embed/jnvUQRmdCM0?si=LSqms3psDuaVdv8H"
+           data-link="https://www.figma.com/proto/GVhMI5QbEWRMxqHjPNfiTY/A3-DMS2-Group-7?node-id=1620-57861&p=f&t=YGFnl7MxYHKhvgCp-1&scaling=min-zoom&content-scaling=fixed&page-id=1620%3A49340"
+           data-description="Can Nghe - Vietnamese Pearl Inlay Art Expo is an event website dedicated to honoring the traditional craft of Vietnamese pearl inlay and invites everyone to explore its enduring charm, through an interactive digital prototype made in Figma."
+           data-overview-img="photo/cannghe.webp" 
+         data-main-img="photo/cannghe.webp">
+    <header class="work-card-header">
+      <h3>Can Nghe - Vietnamese Pearl Inlay Art Exhibition</h3>
+      <div class="work-header-meta">
+        <span class="work-tag">3D</span>
+        <span class="work-year">2025</span>
+      </div>
+    </header>
+    <div class="work-image" aria-hidden="true"></div>
+  </article>
+
+  <!-- Project 7 -->
+  <article class="work-card card-7" 
+           data-title="You've Done Well" 
+           data-tag="Interactive" 
+           data-year="2025"
+           data-link="https://www.figma.com/proto/OiUoYHiBcVTxrSkgDHaQ8J/A2-DMS2---Main-Gameplay-for-Team?node-id=1283-13616&t=v9mh39T6I8T5SDSM-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1283%3A13616&show-proto-sidebar=1your-url-here"
+           data-description="You've Done Well is an 7-step interactive infographic made on Figma. This group project is made to promote the client's product (Unilever) as well as to educate young audience about self care and wellbeing culture."
+           data-overview-img="photo/youvedonewell.webp" 
+         data-main-img="photo/youvedonewell-face.webp">
+    <header class="work-card-header">
+      <h3>You've Done Well</h3>
+      <div class="work-header-meta">
+        <span class="work-tag">Interactive</span>
+        <span class="work-year">2025</span>
+      </div>
+    </header>
+    <div class="work-image" aria-hidden="true"></div>
+  </article>
+
+  <!-- Project 8 -->
+  <article class="work-card card-8" 
+           data-title="...An Alien Baby Became My Roommate!" 
+           data-tag="2D & Illustration" 
+           data-year="2025"
+           data-video="https://www.youtube.com/embed/cPR2hALs8Rc?si=mxK4H0C6FgtMlxTa"
+           data-link="https://drive.google.com/file/d/14xfmXqgfDjtiWXijNhInA8DvHUaHkY9M/view?usp=sharing"
+           data-description="I Was A Normal Boy, Until An Alien Baby Became My Roommate! is a Sound Design and animatic group project. This animatic showcased a range of fun and lively sound effects, ambience, and voice dubbing, all made in Audacity. Role: Animator, sound designer, voice actor"
+           data-overview-img="photo/alien.webp" 
+         data-main-img="photo/alien.webp">
+    <header class="work-card-header">
+      <h3>...An Alien Baby Became My Roommate!</h3>
+      <div class="work-header-meta">
+        <span class="work-tag">Animation</span>
+        <span class="work-year">2025</span>
+      </div>
+    </header>
+    <div class="work-image" aria-hidden="true"></div>
+  </article>
+
+  <!-- Project 9 -->
+  <article class="work-card card-9" 
+           data-title="Hong Ha - Inkling of Justice" 
+           data-tag="3D" 
+           data-year="2025"
+           data-video="https://www.youtube.com/embed/wAvgJKk4lYw?si=-64_Ygx21crCDbGk"
+           data-link="https://drive.google.com/file/d/1Z1bGEHz1AiRMpC90ISs3QihGGAKfMCqJ/view?usp=sharing"
+           data-description="Hong Ha - Inkling of Justice starts as a character design work done by me, then evolves into a 3D modeling and walking cycle animation project using Blender and Substance Painter."
+           data-overview-img="photo/hongha.webp" 
+         data-main-img="photo/hongha.webp">
+    <header class="work-card-header">
+      <h3>Hong Ha - Inkling of Justice</h3>
+      <div class="work-header-meta">
+        <span class="work-tag">3D</span>
+        <span class="work-year">2025</span>
+      </div>
+    </header>
+    <div class="work-image" aria-hidden="true"></div>
+  </article>
+
+  <!-- Project 10 -->
+  <article class="work-card card-10" 
+        data-title="VJ Performance: Vui Vi Vua Vao" 
+           data-tag="Interactive" 
+           data-year="2026"
+           data-video="https://www.youtube.com/embed/8EPY9-8_Wvg?si=JbznevxyeMM6QgZV"
+           data-link="https://youtu.be/_szsuQf_KR4?si=m_wdyH8t7awMt9yM"  
+           data-overlay-img="photo/7Dteam.webp"
+           data-description="Fueled by the love for Vietnam's modern football culture scene, Vui Vi Vua Vao aims to replicate that fun, satirical, and hyper-energetic football spirit through a real-time Touchdesigner VJ group performance.
+           Role: Co-director, 2D artist, sound designer"
+           data-main-img="photo/7Dteam.webp">
+    <header class="work-card-header">
+      <h3>VJ Performance: Vui Vi Vua Vao</h3>
+      <div class="work-header-meta">
+        <span class="work-tag">Interactive</span>
+        <span class="work-year">2026</span>
+      </div>
+    </header>
+    <div class="work-image" aria-hidden="true"></div>
+  </article>
+
+  <!-- Project 11 -->
+<article class="work-card card-11" 
+           data-title="The Feed" 
+           data-tag="Animation" 
+           data-year="2026"
+           data-link="https://youtu.be/cqxFcWtyN4g?si=moW3KzoLWfguc8tV" 
+           data-video="https://www.youtube.com/embed/cqxFcWtyN4g?si=SSntmu0yGFVFNfWT" 
+           data-overlay-img="photo/thefeed-bed.webp"
+           data-description="The Feed is an animation group project that explores themes of echo chambers in the digital age. It guides viewers through a journey in a fashion-oriented world where a boy is searching for his perfect jeans, causing him to find other types of jeans extremely ugly.
+           Role: Animator, character designer, post-production"
+           data-main-img="photo/thefeed-bed.webp">
+    <header class="work-card-header">
+      <h3>The Feed</h3>
+      <div class="work-header-meta">
+        <span class="work-tag">Animation</span>
+        <span class="work-year">2026</span>
+      </div>
+    </header>
+    <div class="work-image" aria-hidden="true"></div>
+  </article>
+
+  <!-- Project 12 -->
+  <article class="work-card card-12" 
+           data-title="The Call From A World Folding Inward" 
+           data-tag="Interactive" 
+           data-year="2026"
+           data-link="your-url-here"
+           data-video="https://www.youtube.com/embed/aOg4EhyOgLY?si=YC9d8YOntsa7t4x4"
+           data-description="The Call From A World Folding Inward is an individual interactive web-based poem that discuss themes of political conflict, capitalism, contemporary social commentary, and emphasizes that hope can be a form of resistance in modern times."
+           data-overview-img="photo/thecall-cover.webp"
+         data-main-img="photo/thecall-cover.webp">
+    <header class="work-card-header">
+      <h3>The Call From A World Folding Inward</h3>
+      <div class="work-header-meta">
+        <span class="work-tag">Interactive</span>
+        <span class="work-year">2026</span>
+      </div>
+    </header>
+    <div class="work-image" aria-hidden="true"></div>
+  </article>
+          </div>
+        
+
+        <div class="works-nav-controls">
+      <button id="prev-card" class="nav-pill-btn" aria-label="Previous project">←</button>
+      <button id="next-card" class="nav-pill-btn" aria-label="Next project">→</button>
+    </div>
+</div>
+
+      </div>
+    </section>
+
+
+    <!-- OVERLAYS-->
+    <div class="work-overlay" id="work-overlay" hidden>
+      <div class="work-overlay-backdrop" data-overlay-close></div>
+      <article class="work-overlay-panel">
+        <button class="work-overlay-close" id="work-overlay-close">×</button>
+        <div class="work-overlay-left"><div class="work-overlay-media" id="overlay-media"></div></div>
+        <div class="work-overlay-content">
+          <div class="overlay-header">
+            <p class="overlay-kicker" id="overlay-kicker">Project Detail</p>
+            <h3 id="overlay-title">Title</h3>
+            <span class="overlay-year-sub" id="overlay-year">2026</span>
+          </div>
+          <p class="overlay-description" id="overlay-description"></p>
+          <div class="overlay-actions"><a href="#" class="overlay-detail-pill" id="overlay-link" target="_blank">View project details ⟶</a></div>
+        </div>
+      </article>
+    </div>
+
+    <div class="gallery-overlay" id="gallery-overlay" hidden>
+      <div class="gallery-overlay-backdrop" id="gallery-overlay-backdrop"></div>
+      <article class="gallery-overlay-panel">
+        <button class="work-overlay-close" id="gallery-overlay-close">×</button>
+        <div class="gallery-overlay-info">
+          <div class="overlay-header">
+            <p class="overlay-kicker" id="gallery-overlay-kicker">2D & Illustration</p>
+            <h3 id="gallery-overlay-title">Title</h3>
+            <span class="overlay-year-sub" id="gallery-overlay-year">2024</span>
+          </div>
+          <p class="overlay-description" id="gallery-overlay-description"></p>
+          <div class="overlay-actions"><a href="#" class="overlay-detail-pill" id="gallery-overlay-link" target="_blank">View project details ⟶</a></div>
+        </div>
+        <div class="gallery-overlay-grid-wrap">
+          <div class="gallery-grid" id="gallery-grid"></div>
+        </div>
+        <div class="gallery-lightbox" id="gallery-lightbox" hidden>
+          <button class="gallery-lightbox-prev" id="gallery-lb-prev">←</button>
+          <img class="gallery-lightbox-img" id="gallery-lb-img" src="">
+          <button class="gallery-lightbox-next" id="gallery-lb-next">→</button>
+          <button class="gallery-lightbox-close" id="gallery-lb-close">×</button>
+        </div>
+      </article>
+    </div>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="page-section" aria-label="About" hidden>
+
+      <div class="about-title-zone">
+        <h2 class="about-main-title" data-text="About me!">About me!</h2>
+      </div>
+
+      <!-- AVATAR STICKY SECTION
+           .ava-pin-wrapper = tall scroll spacer (GSAP uses fỏ spacing).
+           .about-ava-wrap  = the element that gets pinned. -->
+      <div class="ava-pin-wrapper">
+        <div class="about-ava-wrap">
+          <img src="stickers/tay1.svg" class="tay sticker tayL" alt="">
+          <img src="stickers/eye1.svg" class="eye sticker eyeL" alt="">
+          <img src="stickers/tay3.svg" class="tay sticker tayR" alt="">
+          <img src="stickers/eye2.svg" class="eye sticker eyeR" alt="">
+          <div class="about-ava" aria-label="Mai Khue avatar"></div>
+
+          <img src="stickers/go.webp" class="sticker3 go" alt="go decoration" aria-hidden="true">
+
+          <img src="stickers/funraiser.webp" class="sticker3 funraiser" alt="funraiser decoration" aria-hidden="true">
+
+          <img src="stickers/rainbow-cat.webp" class="sticker3 rainbowcat" alt="rainbowcat decoration" aria-hidden="true">
+
+          <img src="stickers/butterfly.webp" class="sticker3 butterfly" alt="butterfly decoration" aria-hidden="true">
+
+          <img src="stickers/long-dog.webp" class="sticker3 longdog" alt="longdog decoration" aria-hidden="true">
+
+          <img src="stickers/triangle.svg" class="sticker3 triangle" alt="triangle decoration" aria-hidden="true">
+
+          <img src="stickers/friend.webp" class="sticker3 friend" alt="friend decoration" aria-hidden="true">
+
+          <img src="stickers/create.webp" class="sticker3 create2" alt="create decoration" aria-hidden="true">
+
+          <img src="stickers/iconsmile.webp" class="sticker3 iconsmile" alt="iconsmile decoration" aria-hidden="true">
+
+          <img src="stickers/cheesy.webp" class="sticker3 cheesy" alt="cheesy decoration" aria-hidden="true">
+
+          <img src="stickers/clover.webp" class="sticker3 clover" alt="clover decoration" aria-hidden="true">
+
+          <img src="stickers/train.webp" class="sticker3 train" alt="train decoration" aria-hidden="true">
+
+        </div>
+      </div>
+
+      <!-- INFO SECTION -->
+      <div class="about-wrap">
+        <div class="about-row ab-who">
+          <div class="about-text">
+            <h3 class="about-sub-title">Who am I?</h3>
+            <p>I'm Mai Khue, a practicing multimedia artist :) </p>
+            <p>I love making things that feel playful, personal, and a little experimental at times. My works often lead with 'subtle maximalism'.</p>
+          </div>
+
+          <img src="stickers/kiwi.svg" class="sticker3 kiwi" alt="kiwi decoration" aria-hidden="true">
+
+          <img src="stickers/hcmc.webp" class="sticker3 hcmc" alt="hcmc decoration" aria-hidden="true">
+
+          <img src="stickers/rock.webp" class="sticker3 rock" alt="rock decoration" aria-hidden="true">
+
+        </div>
+
+        <div class="about-row row-reverse ab-what">
+          <div class="about-text">
+            <h3 class="about-sub-title">What I do...</h3>
+            <p>My work usually involves <span class="ab-what-bold">character designing,<br> modeling (both 2D / 3D)</span>,<span class="ab-what-bold"> and interaction design.</span></p>
+            <p>Lately, I've been experimenting with code and web-based interaction.</p>
+          </div>
+
+          <img src="stickers/pencil.svg" class="sticker3 pencil" alt="pencil decoration" aria-hidden="true">
+
+          <img src="stickers/star-dot.svg" class="sticker3 stardot" alt="stardot decoration" aria-hidden="true">
+
+          <img src="stickers/vs-code.svg" class="sticker3 vs-code" alt="vscode decoration" aria-hidden="true">
+        </div>
+
+        <div class="about-row ab-how">
+          <div class="about-text">
+            <h3 class="about-sub-title">How I work:</h3>
+            <p>I let the project's needs define the medium.<br> This way, I can experiment and learn to adapt to various visual styles, even if it requires extensive research each time.</p>
+          </div>
+          <img src="stickers/alliswell.webp" class="sticker3 alliswell" alt="alliswell decoration" aria-hidden="true">
+          <img src="stickers/lotus.svg" class="sticker3 lotus" alt="lotus decoration" aria-hidden="true">
+        </div>
+
+        <div class="about-row row-reverse ab-interests">
+          <div class="about-text">
+            <h3 class="about-sub-title">My interests!</h3>
+            <p>I read lots of manga and watch films in my spare time.<br> They often sneak in my work under many forms.</p>
+            <p>Also, <span class="green-highlight">green</span> is my favorite color.</p>
+          </div>
+
+          <img src="stickers/dog.svg" class="sticker3 dog" alt="dog decoration" aria-hidden="true">
+
+          <img src="stickers/spark2.svg" class="sticker3 spark2" alt="spark2 decoration" aria-hidden="true">
+
+          <img src="stickers/today.webp" class="sticker3 today" alt="today decoration" aria-hidden="true">
+
+        </div>
+      </div>
+
+      <!-- SKILLSET STICKY SECTION.
+           .skill-wrapper  = tall scroll spacer.
+           .skill-section  = the element that gets pinned. -->
+      <div class="skill-wrapper">
+        <div class="skill-section">
+          <h2 class="skill-title" data-text="Skill set">Skill set</h2>
+          <p class="skill-sentence">When not doing mental gymnastics,<br> I often practice on <span class="skill-highlight" id="changing-word">design</span></p>
+
+          <img src="stickers/ai.svg" class="sticker4 ai1 apps" alt="ai decoration" aria-hidden="true">
+
+          <img src="stickers/blender.svg" class="sticker4 blender apps" alt="blender decoration" aria-hidden="true">
+
+          <img src="stickers/touchdes.svg" class="sticker4 touchdes apps" alt="touchdes decoration" aria-hidden="true">
+
+          <img src="stickers/pts.svg" class="sticker4 pts apps" alt="pts decoration" aria-hidden="true">
+
+          <img src="stickers/auda.svg" class="sticker4 auda apps" alt="auda decoration" aria-hidden="true">
+
+          <img src="stickers/pre.svg" class="sticker4 pre apps" alt="pre decoration" aria-hidden="true">
+        </div>
+      </div>
+
+      <!-- FOOTER -->
+      <div class="connect-footer" id="connect-footer">
+        <div class="connect-footer-inner">
+          <div class="connect-social-block">
+            <h2 class="connect-title">Hi! Let's connect via...</h2>
+
+            <div class="social-icons">
+              <a href="https://www.instagram.com/sliceofpizzza_/" class="social-link" target="_blank"><div class="icon-placeholder"><img src="stickers/insta.svg"></div></a>
+
+              <a href="https://www.facebook.com/maikhue.nguyen.5477" class="social-link" target="_blank"><div class="icon-placeholder"><img src="stickers/facebook.svg"></div></a>
+
+              <a href="https://www.youtube.com/@fishcaykes" class="social-link" target="_blank"><div class="icon-placeholder"><img src="stickers/youtube.svg"></div></a>
+
+            </div>
+          </div>
+
+          <div class="working-hours-block" aria-label="Working hour">
+            <h3 class="working-hours-title">Working hour</h3>
+            <div class="working-hours-list">
+              <p><span>Mon-Fri:</span> <strong>8am - 6pm</strong></p>
+              <p><span>Sat-Sun:</span> <strong>10am - 10pm</strong></p>
+              <p><span>For chatting:</span> <strong>24/7 all week!</strong></p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+    </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="holographic.js"></script>
+  <script src="skillset-scroll.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

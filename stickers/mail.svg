@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 253.5 253.5">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+      }
+
+      .cls-2 {
+        fill: #ff2147;
+      }
+    </style>
+  </defs>
+  <g id="Icons">
+    <g>
+      <rect class="cls-2" width="253.5" height="253.5" rx="50" ry="50"/>
+      <g>
+        <path class="cls-1" d="M129.57,138.42c-1.61,1.48-4.04,1.48-5.65,0l-66.01-60.32h137.67l-66.01,60.32Z"/>
+        <polygon class="cls-1" points="93.55 121.65 51.75 169.05 51.75 83.45 93.55 121.65"/>
+        <path class="cls-1" d="M99.53,127.12l18.91,17.28c2.37,2.17,5.34,3.26,8.31,3.26s5.93-1.08,8.3-3.25l18.92-17.29,42.57,48.28H56.96l42.57-48.28Z"/>
+        <polygon class="cls-1" points="159.95 121.65 201.75 83.45 201.75 169.05 159.95 121.65"/>
+      </g>
+    </g>
+  </g>
+</svg>

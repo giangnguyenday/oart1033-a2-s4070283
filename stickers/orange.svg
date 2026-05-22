@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 143.29 143.29">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#radial-gradient);
+        stroke: #f7931e;
+        stroke-miterlimit: 10;
+        stroke-width: 7px;
+      }
+
+      .cls-2 {
+        fill: url(#radial-gradient-2);
+      }
+
+      .cls-3 {
+        fill: #f58220;
+      }
+    </style>
+    <radialGradient id="radial-gradient" cx="71.64" cy="71.64" fx="97.31" fy="35.35" r="68.14" gradientUnits="userSpaceOnUse">
+      <stop offset=".11" stop-color="#fff33b"/>
+      <stop offset=".16" stop-color="#fee62d"/>
+      <stop offset=".26" stop-color="#fdd51b"/>
+      <stop offset=".36" stop-color="#fdca0f"/>
+      <stop offset=".47" stop-color="#fdc70c"/>
+      <stop offset=".87" stop-color="#f3903f"/>
+      <stop offset="1" stop-color="#ed683c"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient-2" cx="108.5" cy="22.23" fx="108.5" fy="22.23" r="31.36" gradientTransform="translate(-.92 21.68) rotate(-5.66)" gradientUnits="userSpaceOnUse">
+      <stop offset=".24" stop-color="#39b54a"/>
+      <stop offset=".29" stop-color="#2fac49"/>
+      <stop offset=".42" stop-color="#1a9947"/>
+      <stop offset=".57" stop-color="#0b8b46"/>
+      <stop offset=".74" stop-color="#028345"/>
+      <stop offset="1" stop-color="#008145"/>
+    </radialGradient>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g id="orange">
+      <circle class="cls-1" cx="71.64" cy="71.64" r="68.14"/>
+      <path class="cls-2" d="M106.99.87l5.69,14.01c1.33,3.28,5.01,4.94,8.35,3.77l14.82-5.18c.93-.33,1.71.78,1.08,1.55l-9.5,11.56c-2.34,2.84-1.92,7.04.93,9.37l11.58,9.47c.77.63.22,1.86-.75,1.73l-15.55-2.17c-3.51-.49-6.79,1.86-7.45,5.34l-2.83,14.85c-.18.96-1.5,1.09-1.87.19l-5.69-14.01c-1.33-3.28-5.01-4.94-8.35-3.77l-14.82,5.18c-.93.33-1.71-.78-1.08-1.55l9.5-11.56c2.34-2.84,1.92-7.04-.93-9.37l-11.58-9.47c-.77-.63-.22-1.86.75-1.73l15.55,2.17c3.51.49,6.79-1.86,7.45-5.34l2.83-14.85c.18-.96,1.5-1.09,1.87-.19Z"/>
+      <g>
+        <circle class="cls-3" cx="25.71" cy="99.12" r="3.14"/>
+        <circle class="cls-3" cx="42.08" cy="118" r="3.14"/>
+        <circle class="cls-3" cx="47.08" cy="100.24" r="3.14"/>
+        <circle class="cls-3" cx="65.58" cy="106.49" r="3.14"/>
+        <circle class="cls-3" cx="79.28" cy="119.55" r="3.14"/>
+        <circle class="cls-3" cx="35.96" cy="82.22" r="3.14"/>
+      </g>
+    </g>
+  </g>
+</svg>

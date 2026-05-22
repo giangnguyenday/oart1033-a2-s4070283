@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 77.82 72.09">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#radial-gradient);
+        stroke: #80c342;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+    </style>
+    <radialGradient id="radial-gradient" cx="38.91" cy="36.04" fx="38.91" fy="36.04" r="37" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fffcdf"/>
+      <stop offset=".39" stop-color="#fbe487"/>
+      <stop offset=".54" stop-color="#fbe483"/>
+      <stop offset=".68" stop-color="#fbe479"/>
+      <stop offset=".81" stop-color="#fbe667"/>
+      <stop offset=".93" stop-color="#fbe74f"/>
+      <stop offset="1" stop-color="#fbe93c"/>
+    </radialGradient>
+  </defs>
+  <g id="draft">
+    <polygon class="cls-1" points="54.46 4.05 50.37 33.4 77.32 46.12 47.72 49.53 53.17 71.59 29.26 51.81 .5 69.32 19.77 44.94 .5 32.49 22.43 28.8 10.84 .5 37.73 23.03 54.46 4.05"/>
+  </g>
+</svg>

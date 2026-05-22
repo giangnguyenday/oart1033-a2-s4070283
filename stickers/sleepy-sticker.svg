@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 253.57 92.52">
+  <defs>
+    <style>
+      .cls-1 {
+        stroke: #e6e6e6;
+        stroke-miterlimit: 10;
+        stroke-width: 15px;
+      }
+
+      .cls-1, .cls-2 {
+        font-family: ComicSansMS, 'Comic Sans MS';
+        font-size: 65.06px;
+      }
+
+      .cls-1, .cls-3 {
+        fill: #e6e6e6;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g id="sleepy-sticker">
+      <g id="base">
+        <text class="cls-1" transform="translate(7.5 64.72) scale(.67 1)"><tspan x="0" y="0">(- _ - )...zzz</tspan></text>
+        <path class="cls-3" d="M16.75,6.8s39-11.7,109.45-1.17c4.66.7,8.77,3.43,11.18,7.47h0c4.14,6.93,11.62,11.18,19.7,11.18h14.08c4.5,0,8.96.85,13.14,2.5l5.14,2.03h57.91l-15.65,39.57h-89.22l-10.43,15.13h0c0,1.53-1.09,2.84-2.59,3.11-11.24,2.06-57.65,9.32-110.95-.18-1.02-.18-1.77-1.08-1.77-2.11V6.8Z"/>
+      </g>
+      <text class="cls-2" transform="translate(7.5 64.72) scale(.67 1)"><tspan x="0" y="0">(- _ - )...zzz</tspan></text>
+    </g>
+  </g>
+</svg>

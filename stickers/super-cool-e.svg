@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 284.7 121.79">
+  <defs>
+    <style>
+      .cls-1 {
+        stroke: #1a1a1a;
+        stroke-width: .75px;
+      }
+
+      .cls-1, .cls-2 {
+        font-family: 000PiekosFXBasicTeddyBear, '000 PiekosFX Basic [TeddyBear]';
+        font-size: 83.07px;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-1, .cls-3 {
+        fill: #1a1a1a;
+      }
+
+      .cls-4 {
+        letter-spacing: 0em;
+      }
+
+      .cls-5 {
+        fill: #2f559a;
+      }
+
+      .cls-2 {
+        fill: #ffd105;
+        filter: url(#drop-shadow-1);
+        stroke: #ffd105;
+        stroke-width: .5px;
+      }
+
+      .cls-6 {
+        letter-spacing: -.12em;
+      }
+
+      .cls-7 {
+        letter-spacing: -.02em;
+      }
+    </style>
+    <filter id="drop-shadow-1" filterUnits="userSpaceOnUse">
+      <feOffset dx="5" dy="7"/>
+      <feGaussianBlur result="blur" stdDeviation="0"/>
+      <feFlood flood-color="#000" flood-opacity="1"/>
+      <feComposite in2="blur" operator="in"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g id="super-cool">
+      <ellipse class="cls-3" cx="151.65" cy="63.9" rx="133.05" ry="54.83"/>
+      <ellipse class="cls-5" cx="142.96" cy="59.49" rx="124.36" ry="50.42"/>
+      <g id="txt">
+        <text class="cls-1" transform="translate(14.52 98.06) rotate(-6.13) scale(.68 1)"><tspan class="cls-4" x="0" y="0">sup</tspan><tspan class="cls-7" x="108.57" y="0">e</tspan><tspan class="cls-4" x="140.81" y="0">r c</tspan><tspan class="cls-6" x="251.13" y="0">o</tspan><tspan class="cls-4" x="292.83" y="0">ol</tspan></text>
+        <text class="cls-2" transform="translate(7.37 93.53) rotate(-6.13) scale(.68 1)"><tspan class="cls-4" x="0" y="0">sup</tspan><tspan class="cls-7" x="108.57" y="0">e</tspan><tspan class="cls-4" x="140.81" y="0">r c</tspan><tspan class="cls-6" x="251.13" y="0">o</tspan><tspan class="cls-4" x="292.83" y="0">ol</tspan></text>
+      </g>
+    </g>
+  </g>
+</svg>
